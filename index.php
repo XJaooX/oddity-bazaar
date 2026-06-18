@@ -23,6 +23,7 @@ echo "<th>Name</th>";
 echo "<th>Category</th>";
 echo "<th>Price</th>";
 echo "<th>Quantity</th>";
+echo "<th>Action</th>";
 echo "</tr>";
 
 while ($product = mysqli_fetch_assoc($result)) {
@@ -31,6 +32,7 @@ while ($product = mysqli_fetch_assoc($result)) {
     echo "<td>" . $product["category"] . "</td>";
     echo "<td>" . $product["price"] . " €</td>";
     echo "<td>" . $product["quantity"] . "</td>";
+    echo "<td><a href='cart.php?action=add&id=" . $product["id"] . "'>Add to Cart</a></td>";
     echo "</tr>";
 }
 

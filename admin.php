@@ -84,6 +84,8 @@ $result = mysqli_query($conn, $sql);
             <td><?php echo $product["price"]; ?> €</td>
             <td><?php echo $product["quantity"]; ?></td>
             <td>
+                <a href="edit_product.php?id=<?php echo $product["id"]; ?>">Edit</a>
+                |
                 <a href="delete_product.php?id=<?php echo $product["id"]; ?>">Delete</a>
             </td>
         </tr>
